@@ -1,0 +1,21 @@
+01-overview.png:
+  cs: Porovnejte oprávnění čtyř skupin uživatelů ke stejným skupinám hostů.
+  en: Compare four user groups and their permissions on the same host groups.
+02-compact-view.png:
+  cs: V kompaktním zobrazení porovnáte více skupin vedle sebe.
+  en: Compare more user groups side by side in compact view.
+03-problem-tag-filters.png:
+  cs: Zjistěte, které skupiny vidí problémy s tagem service nastaveným na web.
+  en: See which groups can view problems tagged with service set to web.
+04-user-overview.png:
+  cs: Ověřte, zda se uživatel může přihlásit, které hosty vidí a zda mu dorazí oznámení.
+  en: Check whether a user can sign in, which hosts they can see and whether notifications can reach them.
+05-what-they-see.png:
+  cs: Dohledáte skupinu, která uživateli uděluje nebo zakazuje přístup ke konkrétním hostům.
+  en: Trace access to the user group that grants or denies it for a particular host group.
+06-api-token-audit.png:
+  cs: V auditu API tokenů zkontrolujte vlastníka, datum expirace a poslední použití tokenu.
+  en: Review API token owners, expiry dates and last access.
+07-matrix-dark.png:
+  cs: I v tmavém motivu Zabbixu rozlišíte čtení, zápis a zákaz přístupu.
+  en: Distinguish read, read-write and deny rules in the Zabbix dark theme.
